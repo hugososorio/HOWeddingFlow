@@ -1,0 +1,603 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px Arial; color: #1a1a1a; -webkit-text-stroke: #1a1a1a; background-color: #ffffff}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px Arial; color: #103cc0; -webkit-text-stroke: #103cc0; background-color: #ffffff}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px Arial; color: #1a1a1a; -webkit-text-stroke: #1a1a1a; min-height: 11.0px}
+    span.s1 {font-kerning: none}
+    span.s2 {text-decoration: underline ; font-kerning: none; color: #103cc0; -webkit-text-stroke: 0px #103cc0}
+    span.s3 {font-kerning: none; color: #1a1a1a; -webkit-text-stroke: 0px #1a1a1a}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="pt"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;title&gt;WeddingHOPhotoPro V69&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;!-- Tailwind CSS --&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;script src="<a href="https://cdn.tailwindcss.com/"><span class="s2">https://cdn.tailwindcss.com</span></a>"&gt;&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;!-- Ícones --&gt;</span></p>
+<p class="p2"><span class="s3">    &lt;script src="<a href="https://unpkg.com/lucide@latest"><span class="s2">https://unpkg.com/lucide@latest</span></a>"&gt;&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;!-- Fontes --&gt;</span></p>
+<p class="p2"><span class="s3">    &lt;link href="<a href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"><span class="s2">https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap</span></a>" rel="stylesheet"&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;style&gt;</span></p>
+<p class="p1"><span class="s1">        body { font-family: 'Inter', sans-serif; background-color: #f3f4f6; color: #1f2937; }</span></p>
+<p class="p1"><span class="s1">        .app-container { max-width: 100%; margin: 0 auto; padding: 10px; }</span></p>
+<p class="p1"><span class="s1">        .fade-in { animation: fadeIn 0.3s ease-in-out; }</span></p>
+<p class="p1"><span class="s1">        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }</span></p>
+<p class="p1"><span class="s1">        </span></p>
+<p class="p1"><span class="s1">        .pack-card.selected { </span></p>
+<p class="p1"><span class="s1">            border-color: #4f46e5; </span></p>
+<p class="p1"><span class="s1">            background-color: #e0e7ff; </span></p>
+<p class="p1"><span class="s1">            box-shadow: 0 0 0 2px #4f46e5;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p1"><span class="s1">        </span></p>
+<p class="p1"><span class="s1">        .type-selector input:checked + div {</span></p>
+<p class="p1"><span class="s1">            background-color: #4f46e5;</span></p>
+<p class="p1"><span class="s1">            color: white;</span></p>
+<p class="p1"><span class="s1">            border-color: #4f46e5;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p1"><span class="s1">        </span></p>
+<p class="p1"><span class="s1">        .date-box {</span></p>
+<p class="p1"><span class="s1">            min-width: 70px;</span></p>
+<p class="p1"><span class="s1">            display: flex;</span></p>
+<p class="p1"><span class="s1">            flex-direction: column;</span></p>
+<p class="p1"><span class="s1">            align-items: center;</span></p>
+<p class="p1"><span class="s1">            justify-content: center;</span></p>
+<p class="p1"><span class="s1">            border-right: 1px solid #f3f4f6;</span></p>
+<p class="p1"><span class="s1">            padding-right: 10px;</span></p>
+<p class="p1"><span class="s1">            margin-right: 10px;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p1"><span class="s1">        </span></p>
+<p class="p1"><span class="s1">        html, body { overflow-x: hidden; }</span></p>
+<p class="p1"><span class="s1">    &lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body class="text-gray-800"&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;div id="app" class="app-container"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;!-- HEADER --&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;header class="bg-white p-3 rounded-xl shadow-sm mb-4 border-l-4 border-indigo-500 flex flex-col gap-3"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="flex justify-between items-center"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;div class="flex items-center space-x-2"&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;i data-lucide="camera" class="text-indigo-600 h-6 w-6"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;h1 class="text-lg font-bold text-gray-900 tracking-tight"&gt;&lt;span class="text-indigo-600"&gt;Wedding&lt;/span&gt;HOPhotoPro&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;select id="activeYear" onchange="changeYear(this.value)" class="bg-gray-100 text-sm font-bold text-gray-800 rounded-lg px-2 py-1 border-none focus:ring-0"&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;!-- JS preenche --&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;/select&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            </span></p>
+<p class="p1"><span class="s1">            &lt;!-- Botões de Ação --&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="flex gap-2"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;button onclick="openModal()" class="flex-grow bg-indigo-600 text-white px-4 py-3 rounded-xl font-medium hover:bg-indigo-700 transition shadow-md flex items-center justify-center text-sm"&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;i data-lucide="plus" class="h-4 w-4 mr-2"&gt;&lt;/i&gt; Adicionar Evento</span></p>
+<p class="p1"><span class="s1">                &lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;button onclick="openSettings()" class="w-14 bg-gray-200 text-gray-600 rounded-xl hover:bg-gray-300 transition shadow-sm flex items-center justify-center"&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;i data-lucide="settings" class="h-6 w-6"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            &lt;!-- CAMPO DE PESQUISA (NOVO) --&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div id="search-container" class="transition-all duration-300"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;div class="relative"&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;input type="text" id="search-input" oninput="handleSearchInput(this.value)" placeholder="Pesquisar por nome, email, telefone..." class="w-full pl-10 pr-4 py-2 text-sm border-gray-300 rounded-xl bg-gray-50 focus:bg-white border focus:ring-indigo-500 outline-none"&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;i data-lucide="search" class="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-gray-400"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;button onclick="clearSearch()" id="clear-search-btn" class="absolute right-2 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-500 hidden hover:text-red-500 transition p-0.5"&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;i data-lucide="x-circle" class="h-5 w-5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/header&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        &lt;!-- NAVEGAÇÃO --&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;nav class="grid grid-cols-4 gap-1 bg-white p-1 rounded-xl shadow-sm mb-4"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;button onclick="setView('dashboard')" id="btn-dashboard" class="nav-btn py-2 rounded-lg text-xs font-medium flex flex-col items-center justify-center"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;i data-lucide="layout-dashboard" class="h-4 w-4 mb-1"&gt;&lt;/i&gt; Visão</span></p>
+<p class="p1"><span class="s1">            &lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;button onclick="setView('agenda')" id="btn-agenda" class="nav-btn py-2 rounded-lg text-xs font-medium flex flex-col items-center justify-center"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;i data-lucide="list" class="h-4 w-4 mb-1"&gt;&lt;/i&gt; Agenda</span></p>
+<p class="p1"><span class="s1">            &lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;button onclick="setView('calendar')" id="btn-calendar" class="nav-btn py-2 rounded-lg text-xs font-medium flex flex-col items-center justify-center"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;i data-lucide="calendar" class="h-4 w-4 mb-1"&gt;&lt;/i&gt; Calendário</span></p>
+<p class="p1"><span class="s1">            &lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;button onclick="setView('list')" id="btn-list" class="nav-btn py-2 rounded-lg text-xs font-medium flex flex-col items-center justify-center"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;i data-lucide="users" class="h-4 w-4 mb-1"&gt;&lt;/i&gt; Eventos</span></p>
+<p class="p1"><span class="s1">            &lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/nav&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        &lt;!-- CONTEÚDO PRINCIPAL --&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;main id="main-content" class="fade-in pb-20"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;!-- JS injeta aqui --&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/main&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/div&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;!-- MODAL DE SETTINGS (REDUZIDO PARA BREVIDADE, COMPLETO NO JS) --&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div id="settings-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4" style="background-color: rgba(0,0,0,0.6);"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;div class="bg-white w-full sm:max-w-lg h-[90vh] rounded-2xl flex flex-col shadow-2xl overflow-hidden"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="px-4 py-3 border-b flex justify-between items-center bg-gray-50"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;h3 class="text-lg font-bold text-gray-900 flex items-center"&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;i data-lucide="settings" class="h-5 w-5 mr-2 text-gray-500"&gt;&lt;/i&gt; Definições</span></p>
+<p class="p1"><span class="s1">                &lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;button onclick="closeSettings()" class="bg-white p-1 rounded-full text-gray-500 hover:text-gray-800 border"&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;i data-lucide="x" class="h-5 w-5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            </span></p>
+<p class="p1"><span class="s1">            &lt;div class="flex-1 overflow-y-auto p-4 space-y-6"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;p class="text-xs text-gray-500 italic bg-yellow-50 p-2 rounded border border-yellow-100"&gt;</span></p>
+<p class="p1"><span class="s1">                    Nota: Preços aplicam-se apenas a &lt;strong&gt;novos&lt;/strong&gt; registos. Histórico mantém-se inalterado.</span></p>
+<p class="p1"><span class="s1">                &lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;div&gt;&lt;h4 class="font-bold text-indigo-700 text-sm uppercase mb-3 border-b pb-1 flex items-center"&gt;&lt;i data-lucide="heart" class="w-3 h-3 mr-1"&gt;&lt;/i&gt; Packs Casamento&lt;/h4&gt;&lt;div id="settings-packs-list" class="space-y-3"&gt;&lt;/div&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;div&gt;&lt;h4 class="font-bold text-blue-500 text-sm uppercase mb-3 border-b pb-1 flex items-center"&gt;&lt;i data-lucide="baby" class="w-3 h-3 mr-1"&gt;&lt;/i&gt; Packs Batizado&lt;/h4&gt;&lt;div id="settings-cpacks-list" class="space-y-3"&gt;&lt;/div&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;div&gt;&lt;h4 class="font-bold text-gray-600 text-sm uppercase mb-3 border-b pb-1"&gt;Extras (Comuns)&lt;/h4&gt;&lt;div id="settings-extras-list" class="space-y-3"&gt;&lt;/div&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="p-4 border-t bg-gray-50"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;button onclick="saveSettings()" class="w-full bg-indigo-600 text-white py-3 rounded-xl font-bold text-sm shadow-md hover:bg-indigo-700 transition"&gt;Guardar Definições&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/div&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;!-- MODAL (FORMULÁRIO DE EVENTO) (REDUZIDO PARA BREVIDADE, COMPLETO NO JS) --&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div id="couple-modal" class="fixed inset-0 z-40 hidden" style="background-color: rgba(0,0,0,0.5);"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;div class="flex items-end sm:items-center justify-center min-h-full p-0 sm:p-4"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="bg-white w-full sm:max-w-lg h-[95vh] sm:h-auto sm:rounded-2xl rounded-t-2xl flex flex-col shadow-2xl overflow-hidden transform transition-all"&gt;</span></p>
+<p class="p1"><span class="s1">                </span></p>
+<p class="p1"><span class="s1">                &lt;div class="px-4 py-3 border-b flex justify-between items-center bg-gray-50"&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;h3 class="text-lg font-bold text-gray-900" id="modal-title"&gt;Novo Evento&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;button type="button" onclick="closeModal()" class="bg-gray-200 rounded-full p-1 text-gray-500 hover:bg-gray-300"&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;i data-lucide="x" class="h-5 w-5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;/div&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                &lt;div class="flex-1 overflow-y-auto p-4"&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;form id="couple-form" onsubmit="handleFormSubmit(event)" class="space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;input type="hidden" id="couple-id" name="id"&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                        &lt;div class="grid grid-cols-2 gap-2 mb-4"&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;label class="type-selector cursor-pointer"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;input type="radio" name="eventType" value="wedding" class="hidden" checked onchange="toggleEventType('wedding')"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;div class="border border-indigo-200 rounded-lg py-2 text-center text-sm font-bold text-gray-500 transition hover:bg-indigo-50 flex items-center justify-center"&gt;</span></p>
+<p class="p1"><span class="s1">                                    &lt;i data-lucide="heart" class="w-4 h-4 mr-2"&gt;&lt;/i&gt; Casamento</span></p>
+<p class="p1"><span class="s1">                                &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;/label&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;label class="type-selector cursor-pointer"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;input type="radio" name="eventType" value="christening" class="hidden" onchange="toggleEventType('christening')"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;div class="border border-indigo-200 rounded-lg py-2 text-center text-sm font-bold text-gray-500 transition hover:bg-indigo-50 flex items-center justify-center"&gt;</span></p>
+<p class="p1"><span class="s1">                                    &lt;i data-lucide="baby" class="w-4 h-4 mr-2"&gt;&lt;/i&gt; Batizado</span></p>
+<p class="p1"><span class="s1">                                &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;/label&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;/div&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                        &lt;div class="space-y-3"&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;div class="grid grid-cols-2 gap-3"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;div&gt;</span></p>
+<p class="p1"><span class="s1">                                    &lt;label id="lbl-name1" class="text-xs font-bold text-gray-500 uppercase"&gt;Noivo/a 1 &lt;span id="req-name1" class="text-red-500"&gt;*&lt;/span&gt;&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1">                                    &lt;input type="text" name="name1" id="name1" class="w-full border-gray-300 rounded-lg text-sm p-2 bg-gray-50 focus:bg-white border focus:ring-2 focus:ring-indigo-500 outline-none"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;div&gt;</span></p>
+<p class="p1"><span class="s1">                                    &lt;label id="lbl-name2" class="text-xs font-bold text-gray-500 uppercase"&gt;Noivo/a 2 &lt;span class="text-red-500"&gt;*&lt;/span&gt;&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1">                                    &lt;input type="text" name="name2" id="name2" required class="w-full border-gray-300 rounded-lg text-sm p-2 bg-gray-50 focus:bg-white border focus:ring-2 focus:ring-indigo-500 outline-none"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            </span></p>
+<p class="p1"><span class="s1">                            &lt;div class="grid grid-cols-2 gap-3"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;div&gt;</span></p>
+<p class="p1"><span class="s1">                                    &lt;label class="text-xs font-bold text-gray-500 uppercase"&gt;Data &lt;span class="text-red-500"&gt;*&lt;/span&gt;&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1">                                    &lt;input type="date" name="weddingDate" id="weddingDate" required class="w-full border-gray-300 rounded-lg text-sm p-2 bg-gray-50 border focus:ring-2 focus:ring-indigo-500 outline-none"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;div&gt;</span></p>
+<p class="p1"><span class="s1">                                    &lt;label class="text-xs font-bold text-gray-500 uppercase"&gt;Telemóvel&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1">                                    &lt;input type="tel" name="phone" id="phone" class="w-full border-gray-300 rounded-lg text-sm p-2 bg-gray-50 border focus:ring-2 focus:ring-indigo-500 outline-none"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;/div&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                            &lt;div&gt;&lt;label class="text-xs font-bold text-gray-500 uppercase"&gt;Local&lt;/label&gt;&lt;input type="text" name="location" id="location" class="w-full border-gray-300 rounded-lg text-sm p-2 bg-gray-50 border focus:ring-2 focus:ring-indigo-500 outline-none"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;div&gt;&lt;label class="text-xs font-bold text-gray-500 uppercase"&gt;Email&lt;/label&gt;&lt;input type="email" name="email" id="email" class="w-full border-gray-300 rounded-lg text-sm p-2 bg-gray-50 border focus:ring-2 focus:ring-indigo-500 outline-none"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;div&gt;&lt;label class="text-xs font-bold text-gray-500 uppercase"&gt;Notas&lt;/label&gt;&lt;textarea name="notes" id="notes" rows="3" placeholder="Detalhes..." class="w-full border-gray-300 rounded-lg text-sm p-2 bg-gray-50 border focus:ring-2 focus:ring-indigo-500 outline-none"&gt;&lt;/textarea&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;/div&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                        &lt;hr class="border-gray-100"&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                        &lt;div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;h4 class="font-bold text-indigo-700 text-xs uppercase mb-2"&gt;Selecione o Pack &lt;span class="text-red-500"&gt;*&lt;/span&gt;&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;input type="hidden" name="packId" id="packIdInput" required&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;div id="price-source-badge" class="hidden w-full mb-3 px-3 py-2 bg-blue-50 text-blue-800 text-xs rounded border border-blue-100 flex items-center"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;i data-lucide="shield-check" class="w-4 h-4 mr-2"&gt;&lt;/i&gt; </span></p>
+<p class="p1"><span class="s1">                                &lt;span&gt;&lt;strong&gt;Contrato Antigo:&lt;/strong&gt; Preços bloqueados.&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;div id="packs-grid" class="grid grid-cols-1 gap-2"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;h4 class="font-bold text-gray-500 text-xs uppercase mt-4 mb-2"&gt;Extras&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;div id="extras-container" class="grid grid-cols-2 gap-2"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;/div&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                        &lt;hr class="border-gray-100"&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                        &lt;div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;h4 class="font-bold text-green-700 text-xs uppercase mb-2"&gt;Pagamentos&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;div class="grid grid-cols-2 gap-3 mb-3"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;div&gt;&lt;label class="text-xs text-gray-500"&gt;Valor Reserva (€)&lt;/label&gt;&lt;input type="number" id="reservationFee" name="reservationFee" step="0.01" oninput="updateCalculations()" class="w-full border-gray-300 rounded-lg p-2 bg-gray-50 border"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;div&gt;&lt;label class="text-xs text-gray-500"&gt;Data Reserva&lt;/label&gt;&lt;input type="date" id="reservationDate" name="reservationDate" class="w-full border-gray-300 rounded-lg p-2 bg-gray-50 border"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;div id="payments-list" class="space-y-2 mb-2"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;button type="button" onclick="addPayment()" class="text-xs text-indigo-600 font-bold flex items-center bg-indigo-50 px-3 py-2 rounded-lg border border-indigo-100 hover:bg-indigo-100"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;i data-lucide="plus-circle" class="h-3 w-3 mr-1"&gt;&lt;/i&gt; Adicionar Pagamento</span></p>
+<p class="p1"><span class="s1">                            &lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;/div&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                        &lt;div class="pt-4 border-t bg-gray-50 flex flex-col gap-3 sticky bottom-0 -mx-4 px-4 pb-2"&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;div class="flex justify-between items-center text-sm"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;span class="font-bold text-gray-600"&gt;Total: &lt;span id="modal-total" class="text-gray-900"&gt;0€&lt;/span&gt;&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;span class="font-bold text-red-600"&gt;Falta: &lt;span id="modal-balance"&gt;0€&lt;/span&gt;&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;div class="grid grid-cols-2 gap-3"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;button type="button" onclick="closeModal()" class="w-full bg-white border border-gray-300 text-gray-700 py-3 rounded-xl font-bold text-sm shadow-sm hover:bg-gray-50 transition"&gt;Cancelar&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;button type="submit" class="w-full bg-indigo-600 text-white py-3 rounded-xl font-bold text-sm shadow-md hover:bg-indigo-700 active:bg-indigo-800 transition"&gt;Guardar&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;/form&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/div&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;!-- OUTROS MODAIS (APAGAR, FINANCEIRO, ETC. - COMPLETOS NO JS) --&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div id="financial-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4" style="background-color: rgba(0,0,0,0.6);"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;div class="bg-white rounded-xl shadow-2xl w-full max-w-sm overflow-hidden flex flex-col max-h-[90vh]"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="p-4 bg-gray-50 border-b flex justify-between items-center"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;h3 class="font-bold text-gray-900 flex items-center"&gt;&lt;i data-lucide="receipt" class="w-4 h-4 mr-2 text-green-600"&gt;&lt;/i&gt; Resumo Financeiro&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;button onclick="closeFinancialModal()" class="bg-white p-1 rounded-full text-gray-500 hover:text-gray-800 border"&gt;&lt;i data-lucide="x" class="h-4 w-4"&gt;&lt;/i&gt;&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div id="financial-content" class="p-5 overflow-y-auto text-sm space-y-4"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="p-4 border-t bg-gray-50 text-center"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;button onclick="closeFinancialModal()" class="w-full bg-gray-800 text-white py-2 rounded-lg text-sm font-bold hover:bg-gray-700"&gt;Fechar&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div id="delete-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4" style="background-color: rgba(0,0,0,0.6);"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;div class="bg-white rounded-xl shadow-2xl w-full max-w-sm overflow-hidden p-6 text-center"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-red-100 mb-4"&gt;&lt;i data-lucide="alert-triangle" class="h-6 w-6 text-red-600"&gt;&lt;/i&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;h3 class="text-lg leading-6 font-bold text-gray-900"&gt;Apagar Evento&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;p class="text-sm text-gray-500 mt-2"&gt;Esta ação é irreversível. Deseja continuar?&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="mt-6 flex gap-3"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;button onclick="closeDeleteModal()" class="flex-1 bg-white border border-gray-300 text-gray-700 py-2 px-4 rounded-lg text-sm font-bold hover:bg-gray-50"&gt;Cancelar&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;button onclick="executeDelete()" class="flex-1 bg-red-600 text-white py-2 px-4 rounded-lg text-sm font-bold hover:bg-red-700 shadow-sm"&gt;Apagar&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div id="save-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4" style="background-color: rgba(0,0,0,0.6);"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;div class="bg-white rounded-xl shadow-2xl w-full max-w-sm overflow-hidden p-6 text-center"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-indigo-100 mb-4"&gt;&lt;i data-lucide="save" class="h-6 w-6 text-indigo-600"&gt;&lt;/i&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;h3 class="text-lg leading-6 font-bold text-gray-900"&gt;Alterações Detetadas&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;p class="text-sm text-gray-500 mt-2"&gt;Deseja guardar as alterações?&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="mt-6 flex gap-3"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;button onclick="closeSaveModal()" class="flex-1 bg-white border border-gray-300 text-gray-700 py-2 px-4 rounded-lg text-sm font-bold hover:bg-gray-50"&gt;Não&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;button onclick="executeSave()" class="flex-1 bg-indigo-600 text-white py-2 px-4 rounded-lg text-sm font-bold hover:bg-indigo-700 shadow-sm"&gt;Sim&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div id="day-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4" style="background-color: rgba(0,0,0,0.5);"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;div class="bg-white rounded-xl shadow-xl w-full max-w-sm overflow-hidden"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="p-4 border-b flex justify-between items-center bg-gray-50"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;h3 class="font-bold text-gray-900" id="day-modal-title"&gt;Eventos&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;button onclick="closeDayModal()"&gt;&lt;i data-lucide="x" class="text-gray-400 h-5 w-5 hover:text-gray-600"&gt;&lt;/i&gt;&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div id="day-modal-content" class="p-4 space-y-3 max-h-[60vh] overflow-y-auto"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/div&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;script&gt;</span></p>
+<p class="p1"><span class="s1">        // --- CONFIGURAÇÃO INICIAL (DEFAULTS) ---</span></p>
+<p class="p1"><span class="s1">        const DEFAULT_WEDDING_PACKS = { </span></p>
+<p class="p1"><span class="s1">            1: { name: "Pack Básico", price: 500, desc: "1 Fotógrafo" }, </span></p>
+<p class="p1"><span class="s1">            2: { name: "Pack Standard", price: 900, desc: "1 Foto + 1 Vídeo" }, </span></p>
+<p class="p1"><span class="s1">            3: { name: "Pack Premium", price: 1200, desc: "2 Foto + 1 Vídeo" }, </span></p>
+<p class="p1"><span class="s1">            4: { name: "Pack Gold", price: 1500, desc: "2 Foto + 2 Vídeo" } </span></p>
+<p class="p1"><span class="s1">        };</span></p>
+<p class="p1"><span class="s1">        const DEFAULT_CHRISTENING_PACKS = {</span></p>
+<p class="p1"><span class="s1">            1: { name: "Pack Foto", price: 400, desc: "Fotografia" },</span></p>
+<p class="p1"><span class="s1">            2: { name: "Pack Foto + Vídeo", price: 750, desc: "Tudo Incluído" }</span></p>
+<p class="p1"><span class="s1">        };</span></p>
+<p class="p1"><span class="s1">        const DEFAULT_EXTRAS = { </span></p>
+<p class="p1"><span class="s1">            drone: { name: "Drone", price: 150 }, </span></p>
+<p class="p1"><span class="s1">            album: { name: "Álbum", price: 200 }, </span></p>
+<p class="p1"><span class="s1">            sameday: { name: "Sameday", price: 150 }, </span></p>
+<p class="p1"><span class="s1">            trash: { name: "Trash", price: 100 } </span></p>
+<p class="p1"><span class="s1">        };</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        let globalSettings = JSON.parse(localStorage.getItem('wf_hophoto_settings')) || { packs: DEFAULT_WEDDING_PACKS, christeningPacks: DEFAULT_CHRISTENING_PACKS, extras: DEFAULT_EXTRAS };</span></p>
+<p class="p1"><span class="s1">        if (!globalSettings.christeningPacks) globalSettings.christeningPacks = DEFAULT_CHRISTENING_PACKS;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        const STEPS = [</span></p>
+<p class="p1"><span class="s1">            { id: 1, name: "Contrato", color: "bg-indigo-500" },</span></p>
+<p class="p1"><span class="s1">            { id: 2, name: "Pré-Evento", color: "bg-blue-500" },</span></p>
+<p class="p1"><span class="s1">            { id: 3, name: "Dia Evento", color: "bg-purple-500" },</span></p>
+<p class="p1"><span class="s1">            { id: 4, name: "Edição", color: "bg-yellow-500" },</span></p>
+<p class="p1"><span class="s1">            { id: 5, name: "Entregue", color: "bg-green-500" }</span></p>
+<p class="p1"><span class="s1">        ];</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        let couples = JSON.parse(localStorage.getItem('wf_hophoto_couples')) || [];</span></p>
+<p class="p1"><span class="s1">        couples.forEach(c =&gt; { if(!c.eventType) c.eventType = 'wedding'; });</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        let nextId = couples.length &gt; 0 ? Math.max(...couples.map(c =&gt; <a href="http://c.id/"><span class="s2">c.id</span></a>)) + 1 : 1;</span></p>
+<p class="p1"><span class="s1">        let activeYear = new Date().getFullYear();</span></p>
+<p class="p1"><span class="s1">        let currentView = 'list';</span></p>
+<p class="p1"><span class="s1">        let idToDelete = null; </span></p>
+<p class="p1"><span class="s1">        let pendingSaveData = null; </span></p>
+<p class="p1"><span class="s1">        let modalEventType = 'wedding';</span></p>
+<p class="p1"><span class="s1">        let searchTerm = ''; // NOVO: Variável de estado para a pesquisa</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        // NOVO: Função para normalizar texto (sem acentos e minúsculas)</span></p>
+<p class="p1"><span class="s1">        function normalizeText(text) {</span></p>
+<p class="p1"><span class="s1">            if (!text) return "";</span></p>
+<p class="p1"><span class="s1">            // Normaliza para NFD (separa letra de acento) e remove diacríticos (acentos)</span></p>
+<p class="p1"><span class="s1">            return String(text).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, "");</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p1"><span class="s1">        </span></p>
+<p class="p1"><span class="s1">        document.addEventListener('DOMContentLoaded', () =&gt; {</span></p>
+<p class="p1"><span class="s1">            if (couples.length === 0) {</span></p>
+<p class="p1"><span class="s1">                 couples.push({ </span></p>
+<p class="p1"><span class="s1">                    id: nextId++, </span></p>
+<p class="p1"><span class="s1">                    eventType: 'wedding',</span></p>
+<p class="p1"><span class="s1">                    name1: "João", name2: "Maria", </span></p>
+<p class="p1"><span class="s1">                    weddingDate: `${activeYear}-06-15`, location: "Lisboa", </span></p>
+<p class="p1"><span class="s1">                    packId: 2, extras: ["drone"], </span></p>
+<p class="p1"><span class="s1">                    reservationFee: 150, reservationDate: `${activeYear}-01-15`, </span></p>
+<p class="p1"><span class="s1">                    payments: [], totalBudget: 1050, </span></p>
+<p class="p1"><span class="s1">                    stepId: 1, notes: "Exemplo de nota.", phone: "910000000", email: "<a href="mailto:joao.maria@exemplo.com"><span class="s2">joao.maria@exemplo.com</span></a>",</span></p>
+<p class="p1"><span class="s1">                    pricingSnapshot: { packs: JSON.parse(JSON.stringify(globalSettings.packs)), extras: JSON.parse(JSON.stringify(globalSettings.extras)) }</span></p>
+<p class="p1"><span class="s1">                });</span></p>
+<p class="p1"><span class="s1">                 couples.push({ </span></p>
+<p class="p1"><span class="s1">                    id: nextId++, </span></p>
+<p class="p1"><span class="s1">                    eventType: 'christening',</span></p>
+<p class="p1"><span class="s1">                    name1: "Inês", name2: "Silva", </span></p>
+<p class="p1"><span class="s1">                    weddingDate: `${activeYear}-07-20`, location: "Porto", </span></p>
+<p class="p1"><span class="s1">                    packId: 1, extras: ["album"], </span></p>
+<p class="p1"><span class="s1">                    reservationFee: 100, reservationDate: `${activeYear}-03-01`, </span></p>
+<p class="p1"><span class="s1">                    payments: [], totalBudget: 500, </span></p>
+<p class="p1"><span class="s1">                    stepId: 1, notes: "Batizado urgente.", phone: "920000000", email: "<a href="mailto:ines.pais@exemplo.com"><span class="s2">ines.pais@exemplo.com</span></a>",</span></p>
+<p class="p1"><span class="s1">                    pricingSnapshot: { christeningPacks: JSON.parse(JSON.stringify(globalSettings.christeningPacks)), extras: JSON.parse(JSON.stringify(globalSettings.extras)) }</span></p>
+<p class="p1"><span class="s1">                });</span></p>
+<p class="p1"><span class="s1">                 save();</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            renderApp();</span></p>
+<p class="p1"><span class="s1">        });</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        function save() { localStorage.setItem('wf_hophoto_couples', JSON.stringify(couples)); }</span></p>
+<p class="p1"><span class="s1">        </span></p>
+<p class="p1"><span class="s1">        // --- LÓGICA DE PESQUISA (NOVO) ---</span></p>
+<p class="p1"><span class="s1">        function handleSearchInput(value) {</span></p>
+<p class="p1"><span class="s1">            searchTerm = value;</span></p>
+<p class="p1"><span class="s1">            const clearBtn = document.getElementById('clear-search-btn');</span></p>
+<p class="p1"><span class="s1">            if (value.length &gt; 0) {</span></p>
+<p class="p1"><span class="s1">                clearBtn.classList.remove('hidden');</span></p>
+<p class="p1"><span class="s1">            } else {</span></p>
+<p class="p1"><span class="s1">                clearBtn.classList.add('hidden');</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            renderApp();</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        function clearSearch() {</span></p>
+<p class="p1"><span class="s1">            searchTerm = '';</span></p>
+<p class="p1"><span class="s1">            document.getElementById('search-input').value = '';</span></p>
+<p class="p1"><span class="s1">            document.getElementById('clear-search-btn').classList.add('hidden');</span></p>
+<p class="p1"><span class="s1">            renderApp();</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        function filterCouples(data) {</span></p>
+<p class="p1"><span class="s1">            if (!searchTerm) return data;</span></p>
+<p class="p1"><span class="s1">            const normalizedSearch = normalizeText(searchTerm);</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            return data.filter(c =&gt; {</span></p>
+<p class="p1"><span class="s1">                const packsSource = (c.eventType === 'christening' &amp;&amp; c.pricingSnapshot &amp;&amp; c.pricingSnapshot.christeningPacks) ? c.pricingSnapshot.christeningPacks : c.pricingSnapshot.packs || globalSettings.packs;</span></p>
+<p class="p1"><span class="s1">                const extrasSource = c.pricingSnapshot ? c.pricingSnapshot.extras : globalSettings.extras;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                const packName = packsSource[c.packId] ? packsSource[c.packId].name : '';</span></p>
+<p class="p1"><span class="s1">                const extraNames = (c.extras || []).map(e =&gt; extrasSource[e] ? extrasSource[e].name : '').join(' ');</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                // Todos os campos de texto relevantes</span></p>
+<p class="p1"><span class="s1">                const fields = [</span></p>
+<p class="p1"><span class="s1">                    c.name1, c.name2, c.location, c.phone, c.email, c.notes, c.eventType, packName, extraNames</span></p>
+<p class="p1"><span class="s1">                ];</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                // Verifica se o termo de pesquisa existe em algum dos campos (após normalização)</span></p>
+<p class="p1"><span class="s1">                return fields.some(field =&gt; normalizeText(field).includes(normalizedSearch));</span></p>
+<p class="p1"><span class="s1">            });</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p1"><span class="s1">        </span></p>
+<p class="p1"><span class="s1">        // --- FUNÇÕES DE SETTINGS (REDUZIDAS) ---</span></p>
+<p class="p1"><span class="s1">        function openSettings() {</span></p>
+<p class="p1"><span class="s1">            const renderInputs = (obj, prefix, listElId) =&gt; {</span></p>
+<p class="p1"><span class="s1">                const listEl = document.getElementById(listElId);</span></p>
+<p class="p1"><span class="s1">                listEl.innerHTML = Object.keys(obj).map(k =&gt; `</span></p>
+<p class="p1"><span class="s1">                    &lt;div class="flex gap-2 items-center bg-gray-50 p-2 rounded-lg"&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;span class="text-xs font-bold w-6 text-gray-400"&gt;#${k}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;input type="text" id="${prefix}-name-${k}" value="${obj[k].name}" class="flex-grow text-sm border-gray-300 rounded p-1 border"&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;input type="number" id="${prefix}-price-${k}" value="${obj[k].price}" class="w-20 text-sm border-gray-300 rounded p-1 border"&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;span class="text-xs text-gray-500"&gt;€&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                `).join('');</span></p>
+<p class="p1"><span class="s1">            };</span></p>
+<p class="p1"><span class="s1">            renderInputs(globalSettings.packs, 'set-p', 'settings-packs-list');</span></p>
+<p class="p1"><span class="s1">            renderInputs(globalSettings.christeningPacks, 'set-c', 'settings-cpacks-list');</span></p>
+<p class="p1"><span class="s1">            renderInputs(globalSettings.extras, 'set-e', 'settings-extras-list');</span></p>
+<p class="p1"><span class="s1">            document.getElementById('settings-modal').classList.remove('hidden');</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p1"><span class="s1">        function closeSettings() { document.getElementById('settings-modal').classList.add('hidden'); }</span></p>
+<p class="p1"><span class="s1">        function saveSettings() {</span></p>
+<p class="p1"><span class="s1">            const saveInputs = (obj, prefix) =&gt; Object.keys(obj).forEach(k =&gt; { </span></p>
+<p class="p1"><span class="s1">                obj[k].name = document.getElementById(`${prefix}-name-${k}`).value; </span></p>
+<p class="p1"><span class="s1">                obj[k].price = parseFloat(document.getElementById(`${prefix}-price-${k}`).value) || 0; </span></p>
+<p class="p1"><span class="s1">            });</span></p>
+<p class="p1"><span class="s1">            saveInputs(globalSettings.packs, 'set-p');</span></p>
+<p class="p1"><span class="s1">            saveInputs(globalSettings.christeningPacks, 'set-c');</span></p>
+<p class="p1"><span class="s1">            saveInputs(globalSettings.extras, 'set-e');</span></p>
+<p class="p1"><span class="s1">            localStorage.setItem('wf_hophoto_settings', JSON.stringify(globalSettings));</span></p>
+<p class="p1"><span class="s1">            closeSettings(); renderApp();</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        // --- RENDERIZADOR PRINCIPAL (APLICA FILTRO) ---</span></p>
+<p class="p1"><span class="s1">        function renderApp() {</span></p>
+<p class="p1"><span class="s1">            const yearSelect = document.getElementById('activeYear');</span></p>
+<p class="p1"><span class="s1">            const years = [...new Set(couples.map(c =&gt; new Date(c.weddingDate).getFullYear()))].sort();</span></p>
+<p class="p1"><span class="s1">            if (!years.includes(new Date().getFullYear())) years.push(new Date().getFullYear());</span></p>
+<p class="p1"><span class="s1">            yearSelect.innerHTML = years.map(y =&gt; `&lt;option value="${y}" ${y == activeYear ? 'selected' : ''}&gt;${y}&lt;/option&gt;`).join('');</span></p>
+<p class="p1"><span class="s1">            document.querySelectorAll('.nav-btn').forEach(btn =&gt; {</span></p>
+<p class="p1"><span class="s1">                const isActive = <a href="http://btn.id/"><span class="s2">btn.id</span></a> === `btn-${currentView}`;</span></p>
+<p class="p1"><span class="s1">                btn.className = `nav-btn py-2 rounded-lg text-xs font-medium flex flex-col items-center justify-center transition ${isActive ? 'bg-indigo-50 text-indigo-700 ring-1 ring-indigo-100' : 'text-gray-400 hover:text-gray-600'}`;</span></p>
+<p class="p1"><span class="s1">            });</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            // APLICAR FILTRO AQUI</span></p>
+<p class="p1"><span class="s1">            const allData = couples.filter(c =&gt; new Date(c.weddingDate).getFullYear() == activeYear);</span></p>
+<p class="p1"><span class="s1">            const filteredData = filterCouples(allData);</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            const main = document.getElementById('main-content');</span></p>
+<p class="p1"><span class="s1">            if (currentView === 'dashboard') renderDashboard(main, filteredData);</span></p>
+<p class="p1"><span class="s1">            else if (currentView === 'calendar') renderCalendar(main, allData); // Calendário usa todos para a matriz de datas</span></p>
+<p class="p1"><span class="s1">            else if (currentView === 'agenda') renderAgenda(main, filteredData);</span></p>
+<p class="p1"><span class="s1">            else renderList(main, filteredData);</span></p>
+<p class="p1"><span class="s1">            </span></p>
+<p class="p1"><span class="s1">            lucide.createIcons();</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            // Manter valor da pesquisa</span></p>
+<p class="p1"><span class="s1">            document.getElementById('search-input').value = searchTerm;</span></p>
+<p class="p1"><span class="s1">            const clearBtn = document.getElementById('clear-search-btn');</span></p>
+<p class="p1"><span class="s1">            if (searchTerm.length &gt; 0) {</span></p>
+<p class="p1"><span class="s1">                clearBtn.classList.remove('hidden');</span></p>
+<p class="p1"><span class="s1">            } else {</span></p>
+<p class="p1"><span class="s1">                clearBtn.classList.add('hidden');</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        // --- VIEWS (usam dados filtrados) ---</span></p>
+<p class="p1"><span class="s1">        function renderDashboard(container, data) {</span></p>
+<p class="p1"><span class="s1">            const total = data.reduce((sum, c) =&gt; sum + (c.totalBudget || 0), 0);</span></p>
+<p class="p1"><span class="s1">            const paid = data.reduce((sum, c) =&gt; sum + calculatePaid(c), 0);</span></p>
+<p class="p1"><span class="s1">            const pending = total - paid;</span></p>
+<p class="p1"><span class="s1">            </span></p>
+<p class="p1"><span class="s1">            const today = new Date().toISOString().split('T')[0];</span></p>
+<p class="p1"><span class="s1">            const upcoming = couples.filter(c =&gt; c.weddingDate &gt;= today).sort((a,b) =&gt; new Date(a.weddingDate) - new Date(b.weddingDate));</span></p>
+<p class="p1"><span class="s1">            const nextOne = upcoming.length &gt; 0 ? upcoming[0] : null;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            let nextOneHTML = '';</span></p>
+<p class="p1"><span class="s1">            if (nextOne) {</span></p>
+<p class="p1"><span class="s1">                const diffTime = Math.abs(new Date(nextOne.weddingDate) - new Date(today));</span></p>
+<p class="p1"><span class="s1">                const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24)); </span></p>
+<p class="p1"><span class="s1">                nextOneHTML = `&lt;div class="bg-gradient-to-r from-indigo-500 to-purple-600 rounded-xl p-4 text-white shadow-lg mb-6 relative overflow-hidden"&gt;&lt;div class="relative z-10"&gt;&lt;p class="text-xs font-bold opacity-80 uppercase tracking-wide mb-1"&gt;Próximo Evento&lt;/p&gt;&lt;h2 class="text-2xl font-bold leading-tight"&gt;${nextOne.name1} &amp; ${nextOne.name2}&lt;/h2&gt;&lt;div class="flex items-center mt-2 text-sm font-medium"&gt;&lt;i data-lucide="calendar" class="w-4 h-4 mr-2"&gt;&lt;/i&gt; ${new Date(nextOne.weddingDate).toLocaleDateString()}&lt;span class="bg-white text-indigo-600 text-xs font-bold px-2 py-0.5 rounded-full ml-3"&gt;Faltam ${diffDays} dias&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;i data-lucide="heart" class="absolute -bottom-4 -right-4 w-32 h-32 text-white opacity-10"&gt;&lt;/i&gt;&lt;/div&gt;`;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            container.innerHTML = `</span></p>
+<p class="p1"><span class="s1">                ${nextOneHTML}</span></p>
+<p class="p1"><span class="s1">                &lt;h3 class="font-bold text-gray-800 mb-3 text-sm uppercase"&gt;Financeiro&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;div class="grid grid-cols-2 gap-3 mb-6"&gt;${statCard('Previsto', total.toFixed(0)+'€', 'coins', 'bg-blue-100 text-blue-600')}${statCard('Recebido', paid.toFixed(0)+'€', 'check-circle', 'bg-green-100 text-green-600')}${statCard('Em Falta', pending.toFixed(0)+'€', 'alert-circle', 'bg-red-100 text-red-600')}${statCard('Total', data.length, 'users', 'bg-indigo-100 text-indigo-600')}&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;h3 class="font-bold text-gray-800 mb-3 text-sm uppercase"&gt;Workflow&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;div class="space-y-3"&gt;</span></p>
+<p class="p1"><span class="s1">                    ${STEPS.map(s =&gt; {</span></p>
+<p class="p1"><span class="s1">                         const count = couples.filter(c =&gt; new Date(c.weddingDate).getFullYear() == activeYear).filter(c =&gt; c.stepId == <a href="http://s.id/"><span class="s2">s.id</span></a>).length; // Conta sempre sobre todos no ano ativo</span></p>
+<p class="p1"><span class="s1">                         return `&lt;div class="bg-white p-3 rounded-xl shadow-sm border border-gray-100 flex justify-between items-center"&gt;&lt;div class="flex items-center gap-2"&gt;&lt;div class="w-3 h-3 rounded-full ${s.color}"&gt;&lt;/div&gt;&lt;span class="font-medium text-sm"&gt;${<a href="http://s.name/"><span class="s2">s.name</span></a>}&lt;/span&gt;&lt;/div&gt;&lt;span class="font-bold ${count &gt; 0 ? 'text-gray-900' : 'text-gray-300'}"&gt;${count}&lt;/span&gt;&lt;/div&gt;`;</span></p>
+<p class="p1"><span class="s1">                    }).join('')}</span></p>
+<p class="p1"><span class="s1">                &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            `;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        function renderAgenda(container, data) {</span></p>
+<p class="p1"><span class="s1">            if (data.length === 0) { </span></p>
+<p class="p1"><span class="s1">                container.innerHTML = `&lt;div class="text-center py-10 text-gray-400"&gt;${searchTerm ? 'Nenhum evento corresponde à pesquisa.' : `Sem agendamentos para ${activeYear}.`}&lt;/div&gt;`; </span></p>
+<p class="p1"><span class="s1">                return; </span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            const sorted = [...data].sort((a,b) =&gt; new Date(a.weddingDate) - new Date(b.weddingDate));</span></p>
+<p class="p1"><span class="s1">            container.innerHTML = `&lt;div class="space-y-3"&gt;` + sorted.map(c =&gt; {</span></p>
+<p class="p1"><span class="s1">                const date = new Date(c.weddingDate);</span></p>
+<p class="p1"><span class="s1">                const pack = getPackInfo(c);</span></p>
+<p class="p1"><span class="s1">                const extrasSource = c.pricingSnapshot ? c.pricingSnapshot.extras : globalSettings.extras;</span></p>
+<p class="p1"><span class="s1">                </span></p>
+<p class="p1"><span class="s1">                const isChristening = c.eventType === 'christening';</span></p>
+<p class="p1"><span class="s1">                const packColorClass = isChristening ? 'bg-blue-50 text-blue-700 border-blue-100' : 'bg-indigo-50 text-indigo-700 border-indigo-100';</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                return `</span></p>
+<p class="p1"><span class="s1">                    &lt;div class="bg-white p-3 rounded-xl shadow-sm border border-gray-100 flex gap-3 relative overflow-hidden"&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;div class="date-box"&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;span class="text-xs font-bold text-gray-400 uppercase"&gt;${date.toLocaleDateString('pt-PT', { weekday: 'short' }).replace('.', '')}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;span class="text-2xl font-bold text-indigo-600 leading-none"&gt;${date.getDate()}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;span class="text-[10px] font-bold text-gray-400 uppercase mt-1"&gt;${date.toLocaleDateString('pt-PT', { month: 'long' }).substring(0,3)}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;div class="flex-1 flex flex-col justify-center py-1"&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;div class="flex justify-between items-center mb-1.5"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;h3 class="font-bold text-gray-800 text-lg leading-none truncate pr-6"&gt;${c.name1} &amp; ${c.name2}&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            </span></p>
+<p class="p1"><span class="s1">                            &lt;!-- PACK DESTACADO --&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;div class="mb-1.5"&gt;</span></p>
+<p class="p1"><span class="s1">                                &lt;span class="inline-block px-2 py-1 rounded text-xs font-bold border ${packColorClass}"&gt;</span></p>
+<p class="p1"><span class="s1">                                    ${pack ? <a href="http://pack.name/"><span class="s2">pack.name</span></a> : 'Pack não definido'}</span></p>
+<p class="p1"><span class="s1">                                &lt;/span&gt;</span></p>
+<p class="p1"><span class="s1">                            &lt;/div&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                            &lt;!-- EXTRAS SEPARADOS --&gt;</span></p>
+<p class="p1"><span class="s1">                            ${(c.extras &amp;&amp; c.extras.length &gt; 0) ? `</span></p>
+<p class="p1"><span class="s1">                                &lt;div class="flex flex-wrap gap-1 pr-16"&gt;</span></p>
+<p class="p1"><span class="s1">                                    ${c.extras.map(exKey =&gt; {</span></p>
+<p class="p1"><span class="s1">                                        const exName = extrasSource[exKey] ? extrasSource[exKey].name : exKey;</span></p>
+<p class="p1"><span class="s1">                                        return `&lt;span class="text-[10px] text-gray-500 bg-gray-50 border border-gray-100 px-1.5 py-0.5 rounded flex items-center whitespace-nowrap"&gt;&lt;i data-lucide="plus" class="w-2 h-2 mr-0.5 text-gray-400"&gt;&lt;/i&gt;${exName}&lt;/span&gt;`</span></p>
+<p class="p1"><span class="s1">                                    }).join('')}</span></p>
+<p class="p1"><span class="s1">                                &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                            ` : ''}</span></p>
+<p class="p1"><span class="s1">                        &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                        </span></p>
+<p class="p1"><span class="s1">                        &lt;!-- BOTÃO EDITAR (Topo Direito) --&gt;</span></p>
+<p class="p1"><span class="s1">                        &lt;button onclick="openModal(${<a href="http://c.id/"><span class="s2">c.id</span></a>})" class="absolute top-2 right-2 text-gray-300 hover:text-indigo-600 p-1"&gt;&lt;i data-lucide="edit-3" class="w-4 h-4"&gt;&lt;/i&gt;&lt;/button&gt;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                        &lt;!-- LABEL BATIZADO (Fundo Direito) --&gt;</span></p>
+<p class="p1"><span class="s1">                        ${isChristening ? '&lt;span class="absolute bottom-2 right-2 text-[10px] bg-blue-900 text-white px-2 py-1 rounded-lg font-bold uppercase tracking-wider shadow-sm border border-blue-950"&gt;Batizado&lt;/span&gt;' : ''}</span></p>
+<p class="p1"><span class="s1">                    &lt;/div&gt;`;</span></p>
+<p class="p1"><span class="s1">            }).join('') + `&lt;/div&gt;`;</span></p>
+<p class="p1"><span class="s1">            lucide.createIcons();</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        function renderCalendar(container, data) {</span></p>
+<p class="p1"><span class="s1">            let html = '&lt;div class="grid grid-cols-2 gap-2 mb-4"&gt;';</span></p>
+<p class="p1"><span class="s1">            const monthNames = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"];</span></p>
+<p class="p1"><span class="s1">            for (let m = 0; m &lt; 12; m++) {</span></p>
+<p class="p1"><span class="s1">                const startDay = (new Date(activeYear, m, 1).getDay() || 7) - 1;</span></p>
+<p class="p1"><span class="s1">                const daysInMonth = new Date(activeYear, m + 1, 0).getDate();</span></p>
+<p class="p1"><span class="s1">                </span></p>
+<p class="p1"><span class="s1">                html += `&lt;div class="bg-white rounded-lg border border-gray-200 p-2 shadow-sm"&gt;&lt;h2 class="text-xs font-bold text-gray-400 mb-1 uppercase text-center"&gt;${monthNames[m]}&lt;/h2&gt;&lt;div class="grid grid-cols-7 gap-0.5 text-center text-[9px] font-bold text-gray-300 mb-1"&gt;${['S', 'T', 'Q', 'Q', 'S', 'S', 'D'].map(d =&gt; `&lt;div&gt;${d}&lt;/div&gt;`).join('')}&lt;/div&gt;&lt;div class="grid grid-cols-7 gap-0.5"&gt;`;</span></p>
+<p class="p1"><span class="s1">                for (let i = 0; i &lt; startDay; i++) { html += `&lt;div&gt;&lt;/div&gt;`; }</span></p>
+<p class="p1"><span class="s1">                for (let day = 1; day &lt;= daysInMonth; day++) {</span></p>
+<p class="p1"><span class="s1">                    const dateStr = `${activeYear}-${String(m + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;</span></p>
+<p class="p1"><span class="s1">                    const dailyEvents = data.filter(c =&gt; c.weddingDate === dateStr);</span></p>
+<p class="p1"><span class="s1">                    </span></p>
+<p class="p1"><span class="s1">                    let bgClass = 'text-gray-400 bg-gray-50';</span></p>
+<p class="p1"><span class="s1">                    let hasEvent = false;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                    if (dailyEvents.length &gt; 0) {</span></p>
+<p class="p1"><span class="s1">                        hasEvent = true;</span></p>
+<p class="p1"><span class="s1">                        const weddings = dailyEvents.filter(e =&gt; (!e.eventType || e.eventType === 'wedding')).length;</span></p>
+<p class="p1"><span class="s1">                        const christenings = dailyEvents.filter(e =&gt; e.eventType === 'christening').length;</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                        if (weddings &gt; 0 &amp;&amp; christenings &gt; 0) bgClass = 'bg-yellow-400 text-gray-900 shadow-sm font-bold border border-yellow-500'; // Misto</span></p>
+<p class="p1"><span class="s1">                        else if (weddings &gt; 1) bgClass = 'bg-orange-500 text-white shadow-sm border border-orange-600'; // +1 Casamento</span></p>
+<p class="p1"><span class="s1">                        else if (weddings === 1) bgClass = 'bg-red-500 text-white shadow-sm border border-red-600'; // 1 Casamento</span></p>
+<p class="p1"><span class="s1">                        else if (christenings &gt; 0) bgClass = 'bg-blue-300 text-white shadow-sm border border-blue-400'; // Batizado</span></p>
+<p class="p1"><span class="s1">                    }</span></p>
+<p class="p3"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                    html += `&lt;div onclick="${hasEvent ? `openDayDetails('${dateStr}')` : ''}" class="h-7 rounded flex items-center justify-center relative font-bold text-xs cursor-default ${hasEvent ? 'cursor-pointer hover:opacity-80' : ''} ${bgClass}"&gt;${day}&lt;/div&gt;`;</span></p>
+<p class="p1"><span class="s1">                }</span></p>
+<p class="p1"><span class="s1">                html += `&lt;/div&gt;&lt;/div&gt;`;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            html += '&lt;/div&gt;';</span></p>
+<p class="p1"><span class="s1">            </span></p>
+<p class="p1"><span class="s1">            // LEGENDA DO CALENDÁRIO</span></p>
+<p class="p1"><span class="s1">            html += `</span></p>
+<p class="p1"><span class="s1">                &lt;div class="bg-white p-3 rounded-lg border border-gray-100 flex flex-wrap gap-4 text-[10px] text-gray-600 justify-center"&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;div class="flex items-center"&gt;&lt;div class="w-3 h-3 bg-red-500 rounded mr-1"&gt;&lt;/div&gt; 1 Casamento&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;div class="flex items-center"&gt;&lt;div class="w-3 h-3 bg-orange-500 rounded mr-1"&gt;&lt;/div&gt; +1 Casamento&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">                    &lt;div class="flex items-center"&gt;&lt;div class="w-3 h-3 bg-blue-30</span></p>
+</body>
+</html>
